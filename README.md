@@ -1,12 +1,10 @@
 # 🌐 Personal Portfolio Website
 
-A modern and responsive personal portfolio website built to showcase my projects, skills, achievements, and technical journey as a Computer Science student passionate about Frontend Development, Data Science, and Machine Learning.
+A modern and responsive personal portfolio website built to showcase my projects, skills, achievements, and technical journey as a Computer Science student passionate about Full stack Development, Data Science, and Machine Learning.
 
 ---
 
-## 🚀 Live Demo
-
-🔗 [Live Link](https://vaishnavi10706.github.io/Portfolio/)
+## 🚀 Live Demo🔗: [Live Link](https://vaishnavi10706.github.io/Portfolio/)
 
 ---
 
@@ -67,7 +65,7 @@ git clone https://github.com/Vaishnavi10706/Portfolio.git
 
 ## 👩‍💻 Author
 
-Vaishnavi
+**Vaishnavi**
 
 **GitHub:** Vaishnavi10706
 
